@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llmops"
+version = "0.1.0"
+description = "LLM Operations Manager -- multi-key monitoring, model intelligence, and budget tracking for OpenRouter"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.1",
+    "requests>=2.31",
+]
+
+[project.scripts]
+llmops = "llmops.cli:cli"
+
+[tool.setuptools.packages.find]
+include = ["llmops*"]
